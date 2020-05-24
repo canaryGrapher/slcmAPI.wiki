@@ -37,5 +37,7 @@ Download the repo so that you can test it on your localhost.<br />
 <img src="https://www.freepngimg.com/thumb/download_now_button/25493-3-download-now-button-glossy-orange.png" alt="Download now" height="70">
 </a>
 
+***
+
 ## **Questions?**
-Go to our FAQs to see if it is already there, or you can email the developer [here](mailto:yash.aryan@aol.com?subject=Regarding%20slcmAPI).
+Go to our [FAQs](https://github.com/var-greyShader/slcmAPI/wiki/FAQs) to see if it is already there, or you can email the developer [here](mailto:yash.aryan@aol.com?subject=Regarding%20slcmAPI).
