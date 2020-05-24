@@ -12,9 +12,11 @@ This wiki is the main source of documentation for developers working with (or co
 ## Technology Stack
 These are the technologies, libraries and frameworks used to create this API
 <br />
+
    Node.js    |    Express.js    |    Puppeteer    |    Axios    
 --------------|------------------|-----------------|--------------
-<img src="https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg" alt="Download now" height="100"> | 
+<p align="center"><img src="https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg" alt="Download now" height="100"></p> | <p align="center"><img src="https://expressjs.com/images/express-facebook-share.png" alt="Download now" height="100"></p> | <p align="center"><img src="https://developers.google.com/web/tools/images/puppeteer.png" alt="Download now" height="100"></p>  |  <p align="center"><img src="https://user-images.githubusercontent.com/8939680/57233884-20344080-6fe5-11e9-8df3-0df1282e1574.png" alt="Download now" height="100"></p>
+Node.js is an open-source, cross-platform, JavaScript runtime environment that executes JavaScript code outside of a web browser. | Express, is a web application framework for Node.js, designed for building web applications and APIs. | Puppeteer is a Node library which provides a high-level API to control Chrome or Chromium over the DevTools Protocol. | Axios is a Promise-based HTTP client for JavaScript which can be used in Node. js backend to send asynchronous HTTP request to REST endpoints | 
 
 
 ## **Version History**
@@ -28,6 +30,8 @@ These are the technologies, libraries and frameworks used to create this API
 <br />
 
 ## **Want to test it on your local network?**
+
+<br />
 Download the repo and you can test it by navigating to the project folder through your command prompt/terminal and then typing <br />
 `C:\Users\username\Download\slcmAPI> npm install`
 <br />
