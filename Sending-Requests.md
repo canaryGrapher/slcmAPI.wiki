@@ -1,0 +1,1 @@
+# Guide to making requests to the API
