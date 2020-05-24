@@ -15,5 +15,5 @@ Make sure you have the following requirements met before you try to test this AP
 
 
 # Installing all the packages
-Now that you have the environment is set, it is time to test the code. First of all, if your downloaded file is in ZIP format, extract it and place it in the folder you'll want it to live. Now open a terminal in the folder of the code and type <code>npm install</code>. All of the packages needed to run the server will be installed. After installation is completed, type <code>node server.js</code> to run the server. The server is now running on <code>HTTP://localhost:3000/</code>
+Now that you have the environment is set, it is time to test the code. First of all, if your downloaded file is in ZIP format, extract it and place it in the folder you'll want it to live. Now open a terminal in the folder of the code and type <code>npm install</code>. All of the packages needed to run the server will be installed. After installation is completed, type <code>node server.js</code> to run the server. The server is now running on <code>http://localhost:3000/</code>
 <br />
