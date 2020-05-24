@@ -41,4 +41,4 @@ For further instructions, go to the [this](https://github.com/var-greyShader/slc
 ***
 
 ## **Questions?**
-Go to our [FAQs](https://github.com/var-greyShader/slcmAPI/wiki/FAQs) to see if it is already there, or you can email the developer [here](mailto:yash.aryan@aol.com?subject=Regarding%20slcmAPI).
+Go to our [FAQs](https://github.com/var-greyShader/slcmAPI/wiki/FAQs) to see if it is already there, or you can learn how to contact the developer from [here](https://github.com/var-greyShader/slcmAPI/wiki/Contact-Us).
