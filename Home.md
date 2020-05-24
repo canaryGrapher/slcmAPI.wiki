@@ -14,7 +14,7 @@ These are the technologies, libraries and frameworks used to create this API
 <br />
 
    Node.js    |    Express.js    |    Puppeteer    |    Axios    
---------------|------------------|-----------------|--------------
+---|---|---|---
 <img src="https://nodejs.org/static/images/logos/nodejs-new-pantone-black.svg" alt="Download now" height="100"> | <img src="https://expressjs.com/images/express-facebook-share.png" alt="Download now" height="100"> | <img src="https://developers.google.com/web/tools/images/puppeteer.png" alt="Download now" height="100">  |  <img src="https://user-images.githubusercontent.com/8939680/57233884-20344080-6fe5-11e9-8df3-0df1282e1574.png" alt="Download now" height="100">
 [Node.js](https://nodejs.org/en/about/) | [Express.js](https://expressjs.com/) | [Puppeteer](https://developers.google.com/web/tools/puppeteer) | [Axios](https://github.com/axios/axios)
 Node.js is an open-source, cross-platform, JavaScript runtime environment that executes JavaScript code outside of a web browser. | Express, is a web application framework for Node.js, designed for building web applications and APIs. | Puppeteer is a Node library which provides a high-level API to control Chrome or Chromium over the DevTools Protocol. | Axios is a Promise-based HTTP client for JavaScript which can be used in Node. js backend to send asynchronous HTTP request to REST endpoints | 
