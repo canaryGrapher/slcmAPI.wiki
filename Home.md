@@ -29,15 +29,14 @@ Node.js is an open-source, cross-platform, JavaScript runtime environment that e
 <br />
 
 ## **Want to test on your local network?**
-
-<br />
 Download the repo so that you can test it on your localhost.<br />
-<br />
 <a href="https://github.com/var-greyShader/slcmAPI.git" target="_blank">
 <img src="https://www.freepngimg.com/thumb/download_now_button/25493-3-download-now-button-glossy-orange.png" alt="Download now" height="70">
 </a>
 <br />
-or use <code>git clone https://github.com/var-greyShader/slcmAPI.git</code>
+or use `git clone https://github.com/var-greyShader/slcmAPI.git`
+<br /><br />
+For further instructions, go to the [this](https://github.com/var-greyShader/slcmAPI/wiki/Testing) page.
 
 ***
 
