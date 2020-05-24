@@ -31,16 +31,11 @@ Node.js is an open-source, cross-platform, JavaScript runtime environment that e
 ## **Want to test on your local network?**
 
 <br />
-Download the repo and you can test it by navigating to the project folder through your command prompt/terminal and then typing <br />
-`C:\Users\username\Download\slcmAPI> npm install`
-<br />
-followed by
-<br />
-`C:\Users\username\Download\slcmAPI> node server.js`
+Download the repo so that you can test it on your localhost.<br />
 <br />
 <a href="https://github.com/var-greyShader/slcmAPI.git" target="_blank">
-<img src="https://www.freepngimg.com/thumb/download_now_button/25493-3-download-now-button-glossy-orange.png" alt="Download now" height="100">
+<img src="https://www.freepngimg.com/thumb/download_now_button/25493-3-download-now-button-glossy-orange.png" alt="Download now" height="70">
 </a>
 
 ## **Questions?**
-Go to our FAQs to see if it is already there, or you can email the developer [here](mailto:yash.aryan@aol.com?subject=Regarding%20slcmAPI)
+Go to our FAQs to see if it is already there, or you can email the developer [here](mailto:yash.aryan@aol.com?subject=Regarding%20slcmAPI).
