@@ -30,7 +30,7 @@ Node.js is an open-source, cross-platform, JavaScript runtime environment that e
 
 ## **Want to test on your local network?**
 Download the repo so that you can test it on your localhost.<br />
-<a href="https://github.com/var-greyShader/slcmAPI.git" target="_blank">
+<a href="https://github.com/var-greyShader/slcmAPI/archive/master.zip" target="_blank">
 <img src="https://www.freepngimg.com/thumb/download_now_button/25493-3-download-now-button-glossy-orange.png" alt="Download now" height="70">
 </a>
 <br />
