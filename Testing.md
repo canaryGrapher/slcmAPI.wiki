@@ -3,7 +3,7 @@ If you want to test this API on your localhost, or you want to make modification
 First of all, clone the repo using 
 `git clone https://github.com/var-greyShader/slcmAPI.git` or downloading it directly using the following button.
 <br />
-<a href="https://github.com/var-greyShader/slcmAPI.git" target="_blank">
+<a href="https://github.com/var-greyShader/slcmAPI/archive/master.zip" target="_blank">
 <img src="https://www.freepngimg.com/thumb/download_now_button/25493-3-download-now-button-glossy-orange.png" alt="Download now" height="70"></a>
 <br />
 
